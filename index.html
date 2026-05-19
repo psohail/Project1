@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wedding Invitation - Jaffar Sadiq & Noor-e-Ayen</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cinzel:wght@400;500;600;700&family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.4/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" /> -->
+</head>
+<body>
+    <!-- Background Audio -->
+    <audio id="bgMusic" loop>
+        <source src="./audio/wedding-music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Animated Background Canvas -->
+    <canvas id="starsCanvas"></canvas>
+
+    <!-- Islamic Pattern Background -->
+    <div class="islamic-pattern"></div>
+
+    <!-- Floating Particles -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Welcome Screen -->
+    <div class="welcome-screen" id="welcomeScreen">
+        <div class="welcome-content">
+            <div class="crescent-moon">
+                <div class="moon"></div>
+                <div class="star"></div>
+            </div>
+            <div class="bismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+            <h1 class="welcome-title">Wedding Invitation</h1>
+            <div class="ornament">
+                <span class="line"></span>
+                <span class="diamond">❖</span>
+                <span class="line"></span>
+            </div>
+            <p class="welcome-names">Jaffar Sadiq <span class="amp">&</span> Noor-e-Ayen</p>
+            <button class="enter-btn" id="enterBtn">
+                <span>Open Invitation</span>
+                <div class="btn-glow"></div>
+            </button>
+        </div>
+    </div>
+
+    <!-- Music Control -->
+    <div class="music-control" id="musicControl">
+        <div class="music-icon" id="musicIcon">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content" id="mainContent">
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="mosque-silhouette">
+                <svg viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax meet">
+                    <path d="M0,300 L0,200 L100,200 L100,150 Q100,120 130,120 Q130,80 150,80 Q160,60 165,50 L165,30 L170,30 L170,50 Q175,60 185,80 Q205,80 205,120 Q235,120 235,150 L235,200 L300,200 L300,170 Q300,140 330,140 Q330,90 360,70 Q370,50 380,30 L385,10 L390,30 Q400,50 410,70 Q440,90 440,140 Q470,140 470,170 L470,200 L550,200 L550,150 Q550,120 580,120 Q580,80 600,80 Q610,60 615,50 L615,20 L620,20 L620,50 Q625,60 635,80 Q655,80 655,120 Q685,120 685,150 L685,200 L780,200 L780,170 Q780,140 810,140 Q810,90 840,70 Q850,50 860,30 L865,5 L870,30 Q880,50 890,70 Q920,90 920,140 Q950,140 950,170 L950,200 L1050,200 L1050,150 Q1050,120 1080,120 Q1080,80 1100,80 Q1110,60 1115,50 L1115,30 L1120,30 L1120,50 Q1125,60 1135,80 Q1155,80 1155,120 Q1185,120 1185,150 L1185,200 L1200,200 L1200,300 Z" fill="rgba(0,0,0,0.4)"/>
+                </svg>
+            </div>
+
+            <div class="hero-content">
+                <div class="bismillah-top">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
+                <p class="in-name">In the Name of Allah, the Most Beneficent, the Most Merciful</p>
+                <p class="dua">Oh Allah! Guide this marriage to the best of understanding,<br>Happiness, Prosperity & Success – <em>Aameen</em></p>
+
+                <!-- Hero Couple Image -->
+                <div class="hero-couple-image">
+                    <img src="./img/p1.jpg" alt="Muslim Couple" loading="lazy">
+                </div>
+
+                <div class="couple-section">
+                    <div class="couple-name groom">
+                        <span class="label">Groom</span>
+                        <h2>Jaffar Sadiq</h2>
+                        <p class="qualification">B.A.</p>
+                    </div>
+
+                    <div class="heart-divider">
+                        <svg width="60" height="60" viewBox="0 0 60 60">
+                            <path d="M30,50 C30,50 5,32 5,18 C5,10 12,5 18,5 C24,5 30,10 30,15 C30,10 36,5 42,5 C48,5 55,10 55,18 C55,32 30,50 30,50 Z" fill="none" stroke="#d4af37" stroke-width="2"/>
+                        </svg>
+                    </div>
+
+                    <div class="couple-name bride">
+                        <span class="label">Bride</span>
+                        <h2>Noor-e-Ayen</h2>
+                        <p class="qualification">&nbsp;</p>
+                    </div>
+                </div>
+
+                <div class="date-card">
+                    <div class="date-day">Wednesday</div>
+                    <div class="date-num">13</div>
+                    <div class="date-month">May 2026</div>
+                </div>
+            </div>
+
+            <div class="scroll-indicator">
+                <span>Scroll Down</span>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <!-- Families Section -->
+        <section class="section families-section">
+            <h2 class="section-title">With Joyful Hearts</h2>
+            <div class="ornament-divider">۞</div>
+            <p class="section-subtitle">Solicit your gracious presence on the auspicious occasion of the marriage ceremony of our Second Son</p>
+
+            <!-- Decorative couple image -->
+            <div class="families-image">
+                <img src="./img/p2.jpg" alt="Muslim Wedding Couple" loading="lazy">
+            </div>
+
+            <div class="families">
+                <div class="family-card groom-family">
+                    <div class="family-icon">🌙</div>
+                    <h3>Groom's Family</h3>
+                    <p class="parents">Mrs. & Mr. Shaik Allah Bakash Sab</p>
+                    <p class="business">Carpenter Works</p>
+                    <p class="grandfather">Grand S/o. Late Shaik Sarwar Sab</p>
+                    <p class="address">H.No. 6/264, Teliwada,<br>Behind Khaja-e-Azam Masjid,<br>ADONI – 518301</p>
+                    <div class="phones">
+                        <a href="tel:9849476155">📞 98494 76155</a>
+                        <a href="tel:8897029914">📞 88970 29914</a>
+                        <a href="tel:9100508915">📞 91005 08915</a>
+                    </div>
+                </div>
+
+                <div class="union-symbol">
+                    <div class="ring"></div>
+                    <div class="ring"></div>
+                </div>
+
+                <div class="family-card bride-family">
+                    <div class="family-icon">⭐</div>
+                    <h3>Bride's Family</h3>
+                    <p class="parents">Janab H. Abdul Khaleel Sab</p>
+                    <p class="business">&nbsp;</p>
+                    <p class="grandfather">Only Daughter</p>
+                    <p class="address">1st Stand,<br>Near Jamia Masjid,<br>Siruguppa, Ballari Dist.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Events Section -->
+        <section class="section events-section">
+            <h2 class="section-title">Celebrate With Us</h2>
+            <div class="ornament-divider">۞</div>
+            <p class="insha-allah">Insha Allah Shukrana</p>
+
+            <div class="events-grid">
+                <!-- Shukrana -->
+                <div class="event-card">
+                    <div class="event-arch">
+                        <div class="event-header">
+                            <h3>Shukrana</h3>
+                            <div class="event-icon">🤲</div>
+                        </div>
+                    </div>
+                    <div class="event-body">
+                        <div class="event-date">
+                            <span class="day">Wednesday</span>
+                            <span class="num">13</span>
+                            <span class="month">May 2026</span>
+                        </div>
+                        <div class="event-time">⏰ 9:00 PM</div>
+                        <p class="event-venue">A blessed evening of gratitude</p>
+                    </div>
+                </div>
+
+                <!-- Nikah -->
+                <div class="event-card featured">
+                    <div class="event-arch">
+                        <div class="event-header">
+                            <h3>Nikah</h3>
+                            <div class="event-icon">💍</div>
+                        </div>
+                    </div>
+                    <div class="event-body">
+                        <div class="event-date">
+                            <span class="day">Thursday</span>
+                            <span class="num">14</span>
+                            <span class="month">May 2026</span>
+                        </div>
+                        <div class="event-time">⏰ 11:30 AM</div>
+                        <p class="event-venue"><strong>S.A.S Function Hall</strong><br>Tipu Sultan Circle,<br>Deshnur Road, Siruguppa</p>
+                        <a href="https://www.google.com/maps/search/S.A.S+Function+Hall+Tipu+Sultan+Circle+Siruguppa" target="_blank" class="map-btn">📍 View Map</a>
+                    </div>
+                </div>
+
+                <!-- Valima -->
+                <div class="event-card">
+                    <div class="event-arch">
+                        <div class="event-header">
+                            <h3>Valima</h3>
+                            <div class="event-icon">🍽️</div>
+                        </div>
+                    </div>
+                    <div class="event-body">
+                        <div class="event-date">
+                            <span class="day">Saturday</span>
+                            <span class="num">16</span>
+                            <span class="month">May 2026</span>
+                        </div>
+                        <div class="event-time">⏰ 2:00 PM</div>
+                        <p class="event-venue"><strong>K.K.B. Function Hall</strong><br>Arts College Road,<br>Adoni</p>
+                        <a href="https://www.google.com/maps/search/K.K.B+Function+Hall+Arts+College+Road+Adoni" target="_blank" class="map-btn">📍 View Map</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Section -->
+        <section class="section countdown-section">
+            <h2 class="section-title">Counting Down to Nikah</h2>
+            <div class="ornament-divider">۞</div>
+            <div class="countdown" id="countdown">
+                <div class="time-block">
+                    <div class="time-num" id="days">00</div>
+                    <div class="time-label">Days</div>
+                </div>
+                <div class="time-block">
+                    <div class="time-num" id="hours">00</div>
+                    <div class="time-label">Hours</div>
+                </div>
+                <div class="time-block">
+                    <div class="time-num" id="minutes">00</div>
+                    <div class="time-label">Minutes</div>
+                </div>
+                <div class="time-block">
+                    <div class="time-num" id="seconds">00</div>
+                    <div class="time-label">Seconds</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quranic Verse -->
+        <section class="section verse-section">
+            <!-- Decorative couple image -->
+            <!-- <div class="verse-image"> -->
+                <!-- <img src="https://images.unsplash.com/photo-1604017011826-d3b4c23f8914?w=800&q=80" alt="Muslim Couple Hands" loading="lazy"> -->
+            <!-- </div> -->
+
+            <div class="verse-card">
+                <div class="quran-arabic">
+                    وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+                </div>
+                <p class="verse-translation">
+                    "And among His signs is that He created for you mates from among yourselves, that you may dwell in tranquility with them, and He has put love and mercy between your hearts."
+                </p>
+                <p class="verse-ref">— Surah Ar-Rum (30:21)</p>
+            </div>
+        </section>
+
+        <!-- Compliments -->
+        <section class="section compliments-section">
+            <h2 class="section-title">With Best Compliments From</h2>
+            <div class="ornament-divider">۞</div>
+            <div class="compliments-list">
+                <p>Janab Khader Basha (SGP)</p>
+                <p>Janab Khaja Hussain (Adoni)</p>
+                <p>S. Saddam Hussain & Brothers</p>
+                <p>Relatives & Friends</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-pattern"></div>
+            <p class="dua-end">جَزَاكَ اللهُ خَيْرًا</p>
+            <p class="thank-you">May Allah bless you for joining our celebration</p>
+            <div class="footer-stars">✦ ✦ ✦</div>
+
+            <div class="bottom-decor">
+                <div class="bottom-line"></div>
+                <div class="footer-bar">
+                    <div class="footer-credit">Designed &amp; Developed by — <strong class="DevName">Sohail</strong></div>
+                    <div class="footer-divider"></div>
+                    <div class="footer-contact">
+                        📞 Contact Us
+                        <div class="social-icons">
+                            <a href="https://www.instagram.com/md_sohail_4/"
+                                class="social-link instagram"
+                                title="Instagram"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Instagram">
+                                <i class="fa-brands fa-instagram"></i>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/psohail/"
+                                class="social-link linkedin"
+                                title="LinkedIn"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+
+                            <a href="https://www.snapchat.com/add/md_sohail_4"
+                                class="social-link snapchat"
+                                title="Snapchat"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="Snapchat">
+                                <i class="fa-brands fa-snapchat-ghost"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
